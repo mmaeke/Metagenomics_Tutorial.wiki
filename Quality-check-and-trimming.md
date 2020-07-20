@@ -1,4 +1,3 @@
-## Quality check and trimming
 When receiving your raw reads after sequencing you very often can see some bias in the beginning of your sequences, also some adapters might still be included in your sequence. A quality check will give you further information about your raw sequences. This check then also helps you to examine the quality of your reads and tells you about contamination. After this first quality check you will then need to trim your sequences accordingly. While trimming, you remove adapters and sequences of bad quality. To see if your trimming worked, you can then repeat the quality check once again after your trimming step.
 
 ### FastQC
