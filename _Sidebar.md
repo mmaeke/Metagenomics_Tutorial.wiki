@@ -1,6 +1,8 @@
 * [Home](https://github.com/mmaeke/Metagenomics_Tutorial/wiki)
 * [Let's start with Metagenomics](https://github.com/mmaeke/Metagenomics_Tutorial/wiki/Let's-start-with-Metagenomics!)
 * [Quality check and trimming](https://github.com/mmaeke/Metagenomics_Tutorial/wiki/Quality-check-and-trimming)
+* [Optional: abundance estimation]()
 * [De novo Assembly](https://github.com/mmaeke/Metagenomics_Tutorial/wiki/De-novo-Assembly)
 * [Binning]()
+* [Annotation]()
 * [Further analysis](https://github.com/mmaeke/Metagenomics_Tutorial/wiki/Further-analysis)
