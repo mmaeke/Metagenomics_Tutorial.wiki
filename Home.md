@@ -1,3 +1,7 @@
+Metagenomics Tutorial
+
+This tutorial is meant to give you first insights into metagenomics and a possible workflow to analyze your metagenomes. All that is listed here shall help you to get a first idea of programs you can use (of course there are so many more possibilites out there). From here you can then also start exploring even more options. But let's stick to some basics and programs I found very easy to understand in the beginning, first.
+
 **Metagenomics** is the study of pooled DNA or RNA recovered from environmental sample containing organisms that have not been isolated and identified.
 
 A **metagenome** is a collection of genomes from all the cells present in a particular environment.
