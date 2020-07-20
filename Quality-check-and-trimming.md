@@ -43,3 +43,6 @@ Here is also a brief summary of the different modules:
    
 ### BBduk 
 is a program belonging to [BBTools](https://jgi.doe.gov/data-and-tools/bbtools/bb-tools-user-guide/bbduk-guide/). With BBduk we can quality-trim and filter, trim adapters and also filter contaminants. Also, many other operations can be done. For further information check out the Link, there you will find an overview of all the options you can use.
+  
+  
+After the quality trimming we will then once again do a quality check to see if  our reads improved.
