@@ -27,8 +27,6 @@ To improve your assembly you can map your retrieved bin back to your reads.
 
 
 
-## Quality check and filtering
-
 ## First abundance estimation of Metagenomic reads
 ### using Kraken2 and Bracken
 
