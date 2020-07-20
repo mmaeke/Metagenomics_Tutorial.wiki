@@ -39,6 +39,7 @@ Here is also a brief summary of the different modules:
 9. Sequence duplication level shows how unique your sequences are in the library. So in the best case most sequences occur once. In the top you can see the sequence duplication level, giving you information about the percentage of sequences, which is non unique.
 
 10. Overrepresented sequences looks for individual sequences, which are overrepresented and make up more than 0.1 % of your library. 
-
-
-
+   
+   
+### BBduk 
+is a program belonging to [BBTools](https://jgi.doe.gov/data-and-tools/bbtools/bb-tools-user-guide/bbduk-guide/). With BBduk we can quality-trim and filter, trim adapters and also filter contaminants. Also, many other operations can be done. For further information check out the Link, there you will find an overview of all the options you can use.
