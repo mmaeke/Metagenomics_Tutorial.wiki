@@ -9,7 +9,7 @@ A **metagenome** is a collection of genomes from all the cells present in a part
 
 If you would like to dive deeper into the world of 'omics there are some good [Seminars](https://www.youtube.com/watch?v=R9KLkCZ95cU) from the Meren Lab. Every wednesday 4pm a new video is going live on their [Youtube Channel](https://www.youtube.com/channel/UCVFH6ULygyqqLGfDnmf0G4A).
 
-
+____
 
 **Before now going deeper into the analysis we will first start with some basics:**
 
@@ -24,6 +24,6 @@ The expression **reads** is used for single DNA or protein fragments.
 A **scaffold** is further a part of a reconstructed sequence containing contigs and gaps.
 
 <p align="center">
-  <img height="200" src="https://github.com/mmaeke/Metagenomics_Tutorial/blob/master/Images/Overview_MG.png" />
+  <img height="300" src="https://github.com/mmaeke/Metagenomics_Tutorial/blob/master/Images/Overview_MG.png" />
 </p>
 
