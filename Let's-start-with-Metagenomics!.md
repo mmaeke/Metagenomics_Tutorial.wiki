@@ -1,4 +1,4 @@
-A metagenomic analysis consists of various steps: 
+A metagenomic analysis consists of various steps. Below you can find a general workflow, but I will also summarize it briefly for you:
 
 1. Your sample hast to be filtered and DNA needs to be extracted. (Field work)
 
@@ -6,20 +6,21 @@ A metagenomic analysis consists of various steps:
 
 3. After sequencing you will receive your reads. Your reads are small gene fragments from all the genomes present in your environment. Basically, you now have many puzzles mixed together and now our goal will be to sort the different puzzles apart and then put each puzzle back together.
 
-Steps 1-3 were done before, now we are coming to the steps, which are important for you and your work.
+   Steps 1-3 were done before. They might be also interesting to look at but are not of major interest for us at this point. We are now coming to the actual bioinformatic analyses, which will be the main part of your work.
 
-4. We are now coming to the actual bioinformatic analyses. To analyze metagenomes several steps are required:
- - Quality check and trimming
- - Assembly
- - Binning
- - Annotation
 
-To further improve the quality and completeness of your metagenomic reads you can perform bin targeted reassemblies. This means you use your retrieved bins and map these back to the assembly. This might fill gaps and lengthen sequences. 
+4. To analyze metagenomes several steps are required:
+   - Quality check and trimming
+   - Assembly
+   - Binning
+   - Annotation
 
+    To further improve the quality and completeness of your metagenomic reads you can perform bin targeted reassemblies. This means you use your retrieved bins and map these back to the assembly. This might fill gaps and lengthen sequences. 
 
 <p align="center">
   <img height="500" src="https://github.com/mmaeke/Metagenomics_Tutorial/blob/master/Images/Metagenomics%20Workflow.png" />
 </p>
+
 
 
 
