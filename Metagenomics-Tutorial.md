@@ -1,6 +1,3 @@
-Welcome to the Metagenomics_Tutorial wiki!
-
-# Metagenomics Tutorial
 **Metagenomics** is the study of pooled DNA or RNA recovered from environmental sample containing organisms that have not been isolated and identified.
 
 A **metagenome** is a collection of genomes from all the cells present in a particular environment.
