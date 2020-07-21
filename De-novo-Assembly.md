@@ -50,14 +50,22 @@ When looking at the actual de Bruijn graph you can see, that there are actually 
 
 ![DeBruijn10](https://github.com/mmaeke/Metagenomics_Tutorial/blob/master/Images/DeBruijn10.png) 
 
-All these single paths are build from different contigs. For understanding this basically means: an assembly is a set of sequences which best approximate the original sequenced material. When doing your de novo assembly the program you use looks for overlapping regions on your reads to create contigs. These contigs are further combined to build scaffolds.
+When doing your de novo assembly the program you use looks for overlapping regions on your reads to create contigs. These contigs then build different Eulerian paths. These contigs are further combined to build scaffolds. 
 
 ![DeBruijnContig](https://github.com/mmaeke/Metagenomics_Tutorial/blob/master/Images/DeBruijnContig.png)
 
+For understanding, what Assemblers are doing is basically combining a set of sequences which best approximate the original sequenced material.
+
 The program we will be using for our de novo assembly is [Megahit](https://github.com/voutcn/megahit). This program assembles large and complex metagenomic data using de Bruijn graphs. 
+
+You might as well visualize your assembly using the program [BANDAGE](https://github.com/rwick/bandage) (**B**ioinformatic **A**pplication for **N**avigating **d**e novo **A**ssembly **G**raphs **E**asily). This gives you an overview of connected contigs within your assembly.
 
 For further bin targeted reassemblies we will be using [SPAdes](https://github.com/ablab/spades). SPAdes is using iterative assemblies over kmers of increasing lengths and uses the "knowledge" of assemblies with smaller kmers (which are easier to compute) to optimize assemlies with larger kmers.
 
-In the end you might as well visualize your assembly using the program [BANDAGE](https://github.com/rwick/bandage) (**B**ioinformatic **A**pplication for **N**avigating **d**e novo **A**ssembly **G**raphs **E**asily). This gives you an overview of connected contigs within your assembly.
+As you can imagine it is pretty easy to assemble a metagenomie if you only have few taxa within. The more taxa are present in a metagenome, the more complex the assembly becomes. Further, closely related taxa, i.e. strain-level variation, complicate the assembly even more. With high complexity metagenomes and high strain-level variation you might observe chimeric contigs. These are contigs  combining sequences from more than one genome. Such chimeric contigs are formed when short sequence reads from two different genomes are incorrectly assembled into one contig due to a short region of similar sequence.
+Also, polymorphism (i. e. little sequence variations) within divergent reads from the same genomic region might obscure your assembly. The same regions are then recognized as different loci.
+
+To recover coverage (proxy for relative abundance) and single nucleotide polymorphisms we can map our reads back to the assembly.
+
 
 Source:NGS Tutorial MarMic
