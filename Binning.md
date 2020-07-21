@@ -1,6 +1,6 @@
-Binning means to tell your sequences apart. We are now looking at different characteristics of the contigs/scaffolds and this will help to figure out which of the contigs/scaffolds are belonging to the same population.
+Binning means to tell your sequences apart. We are now looking at different characteristics of the contigs/scaffolds and this will help to figure out which of the contigs/scaffolds are belonging to the same population. 
 
-There are many different binning algorithms.
+There are many different binning algorithms. What all of them do is cluster different bins.
 
 One of the characteristics these binning programs use is **Coverage**. One thing coverage tells us is how abundant a population might be. The higher the coverage, the more abundant the population. But coverage also helps us to distinguish between populations. Contigs with similar coverage probably derive from the same population. 
 
