@@ -48,14 +48,14 @@ The next step is to build De Bruijn graphs, starting at a linear sequence. Ident
 
 When looking at the actual de Bruijn graph you can see, that there are actually multiple Eulerian paths.
 
-![DeBruijn1](https://github.com/mmaeke/Metagenomics_Tutorial/blob/master/Images/DeBruijn10.png) 
+![DeBruijn10](https://github.com/mmaeke/Metagenomics_Tutorial/blob/master/Images/DeBruijn10.png) 
 
-All these single paths are build from different contigs. For understanding this basically means: an assembly is a set of sequences which best approximate the original sequenced material. When doing your de novo assembly the program you use looks for overlapping regions on your reads to create longer contigs.
+All these single paths are build from different contigs. For understanding this basically means: an assembly is a set of sequences which best approximate the original sequenced material. When doing your de novo assembly the program you use looks for overlapping regions on your reads to create contigs. These contigs are further combined to build scaffolds.
 
-The program we will be using here is [Megahit](https://github.com/voutcn/megahit). This program assembles large and complex metagenomic data using de Bruijn graphs. 
+The program we will be using for our de novo assembly is [Megahit](https://github.com/voutcn/megahit). This program assembles large and complex metagenomic data using de Bruijn graphs. 
 
 For further bin targeted reassemblies we will be using [SPAdes](https://github.com/ablab/spades). SPAdes is using iterative assemblies over kmers of increasing lengths and uses the "knowledge" of assemblies with smaller kmers (which are easier to compute) to optimize assemlies with larger kmers.
 
-In the end you might as well visualize your assembly using the program [BANDAGE](https://github.com/rwick/bandage) (**B**ioinformatic **A**pplication for **N**avigating **d**e novo **A**ssembly **G**raphs **E**asily).
+In the end you might as well visualize your assembly using the program [BANDAGE](https://github.com/rwick/bandage) (**B**ioinformatic **A**pplication for **N**avigating **d**e novo **A**ssembly **G**raphs **E**asily). This gives you an overview of connected contigs within your assembly.
 
 Source:NGS Tutorial MarMic
