@@ -4,5 +4,6 @@
 * [Optional: abundance estimation]()
 * [De novo Assembly](https://github.com/mmaeke/Metagenomics_Tutorial/wiki/De-novo-Assembly)
 * [Binning](https://github.com/mmaeke/Metagenomics_Tutorial/wiki/Binning)
+* [Identification of your MAG](https://github.com/mmaeke/Metagenomics_Tutorial/wiki/Identification-of-your-MAG)
 * [Annotation]()
 * [Further analysis](https://github.com/mmaeke/Metagenomics_Tutorial/wiki/Further-analysis)
