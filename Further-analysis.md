@@ -9,23 +9,6 @@
 ### Kraken2/Bracken
 
 
-## Optional: Reference guided assembly
-
-
-## Readmapping
-Is used to generate statistics of your assembly.
-### Bowtie2
-
-## Binning
-### Anvi'o
-
-After binning you can use CheckM to get your Bin statistics.
-
-## Bin targeted reassemblies
-To improve your assembly you can map your retrieved bin back to your reads.
-### Spades
-
-
 
 ## First abundance estimation of Metagenomic reads
 ### using Kraken2 and Bracken
