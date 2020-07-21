@@ -4,7 +4,7 @@ A metagenomic analysis consists of various steps. Below you can find a general w
 
 2. Extracted DNA is then sent away for sequencing. Further library preparations are done and sequencing is performed. If you would like to understand the sequencing procedure you can have a look at this [Video](https://www.youtube.com/watch?v=fCd6B5HRaZ8), which shows you the Illumina sequencing by synthesis. (Wet Lab)
 
-3. After sequencing you will receive your reads. Your reads are small gene fragments from all the genomes present in your environment. Basically, you now have many puzzles mixed together and now our goal will be to sort the different puzzles apart and then put each puzzle back together.
+3. After sequencing you will receive your reads. Your reads are small gene fragments from all the genomes present in your environment. Basically, you now have many puzzles mixed together and now our goal is to tell those puzzles apart by finding those pieces belonging together. Then, further characteristics will help you to sort the different puzzles and make more sense out of every one of them.
 
    Steps 1-3 were done before. They might be also interesting to look at but are not of major interest for us at this point. We are now coming to the actual bioinformatic analyses, which will be the main part of your work.
 
