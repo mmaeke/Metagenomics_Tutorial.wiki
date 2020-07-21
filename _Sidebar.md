@@ -3,6 +3,6 @@
 * [Quality check and trimming](https://github.com/mmaeke/Metagenomics_Tutorial/wiki/Quality-check-and-trimming)
 * [Optional: abundance estimation]()
 * [De novo Assembly](https://github.com/mmaeke/Metagenomics_Tutorial/wiki/De-novo-Assembly)
-* [Binning]()
+* [Binning](https://github.com/mmaeke/Metagenomics_Tutorial/wiki/Binning)
 * [Annotation]()
 * [Further analysis](https://github.com/mmaeke/Metagenomics_Tutorial/wiki/Further-analysis)
