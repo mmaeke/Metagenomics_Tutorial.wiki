@@ -2,7 +2,7 @@ After now doing some bin targeted reassemblies you retrieved high quality MAGs (
 
 **How do you now identify these MAGs?**
 
-You can compare your sequence to other sequences. For this you can use either a 16S rRNA gene sequence or another conserved ribosomal protein or single-copy gene. You can now compare this to other sequences by using different approaches.
+For figuring out the phylogeny of your MAGs you can compare your sequences from the MAGs to other sequences. For this you can use either a 16S rRNA gene sequence or another conserved ribosomal protein or single-copy gene. You can compare your sequences to other sequences by using different approaches:
 
 1. DNA-DNA hybridization (DDH) method
 
@@ -19,8 +19,10 @@ You can compare your sequence to other sequences. For this you can use either a 
    identity > 98.7% --> SAME species
 
 
-One simple method is to simply [BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi?LINK_LOC=blasthome&PAGE_TYPE=BlastSearch&PROGRAM=blastn) your sequence on NCBI. BLAST stands for **B**asic **L**ocal **A**lignment **S**earch **T**ool. What this program basically does is to compare your sequence with a database of sequences. (There is a hugh algorithm behind it but we won't go into more detail here.)
-Another database you can compare your sequence to is [GTDB](https://gtdb.ecogenomic.org/).
+The easiest way to find out about the phylogeny of your MAG is to extract a 16S rRNA gene sequence and [BLAST](https://blast.ncbi.nlm.nih.gov/Blast.cgi?LINK_LOC=blasthome&PAGE_TYPE=BlastSearch&PROGRAM=blastn) your sequence on NCBI. BLAST stands for **B**asic **L**ocal **A**lignment **S**earch **T**ool. Depending on what kind of sequence you have, you have different options there. What this program basically does is to compare your sequence with a database of sequences. (There is a hugh algorithm behind it but we won't go into more detail here.)
+Unfortunately you sometimes lack this gene in your MAG. In that case you might then use marker genes from your MAGs to screen other databases. Another database working with the marker gene approach is [GTDB](https://gtdb.ecogenomic.org/).
+
+From 16S rRNA genes or other protein sequences you can also build phylogeny trees. These are also always nice to look at in your Thesis or Paper. For this however we will need another tutorial.
 
 
 
