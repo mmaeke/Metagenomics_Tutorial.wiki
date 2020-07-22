@@ -1,3 +1,5 @@
-When doing your de novo assembly you used general parameters. This however might mean, these parameteres weren't optimized for your particular genome. Doing reassemblies might thereofore help to improve the quality of your assembly and therefore also genome bins.
+When doing your de novo assembly you used general parameters. This however might mean, these parameteres weren't optimized for your particular genome. Doing reassemblies might thereofore help to improve the quality of your assembly and therefore also your genome bins.
 
-In the previous step you extracted bins. By now remapping the scaffolds from your bin to your metagenomic reads you can improve your further assembly. This might help to reduce the number of contigs, scaffolds (you are trying to get only few but long scaffolds), N50 values and therefore might complete some sequences.
+In the previous step you extracted bins. By now remapping the scaffolds from your bin to your metagenomic reads you can improve your further assembly. This might help to reduce the number of contigs, scaffolds (you are trying to get only few but long scaffolds), N50 values and therefore might complete some sequences.#
+
+We can now use the program [Tablet](https://ics.hutton.ac.uk/tablet/) to have a look at our read alignment. The program visualizes the sequence assembly by showing mapped reads to sequences. You can also use this as a quality check four your assembly.
