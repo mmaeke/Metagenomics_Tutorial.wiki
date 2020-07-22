@@ -7,4 +7,4 @@
 * [Bin targeted reassembly](https://github.com/mmaeke/Metagenomics_Tutorial/wiki/Bin-targeted-reassembly)
 * [Identification of your MAG](https://github.com/mmaeke/Metagenomics_Tutorial/wiki/Identification-of-your-MAG)
 * [Annotation](https://github.com/mmaeke/Metagenomics_Tutorial/wiki/Annotation)
-* [Further analysis](https://github.com/mmaeke/Metagenomics_Tutorial/wiki/Further-analysis)
+
