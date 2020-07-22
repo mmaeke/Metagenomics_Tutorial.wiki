@@ -28,6 +28,5 @@ A **scaffold** is further a part of a reconstructed sequence containing contigs 
   <img height="300" src="https://github.com/mmaeke/Metagenomics_Tutorial/blob/master/Images/Overview_MG.png" />
 </p>
 
+References:
 [1] http://www.metagenomics.wiki/pdf/definition
-
-Reference: http://www.metagenomics.wiki/pdf/definition
