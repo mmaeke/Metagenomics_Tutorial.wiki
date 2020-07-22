@@ -65,7 +65,7 @@ For further bin targeted reassemblies you will be using [SPAdes](https://github.
 As you can imagine it is pretty easy to assemble a metagenome if you only have few taxa within. The more taxa are present in a metagenome, the more complex the assembly becomes. Further, closely related taxa, i.e. strain-level variation, complicate the assembly even more. With high complexity metagenomes and high strain-level variation you might observe chimeric contigs. These are contigs  combining sequences from more than one genome. Such chimeric contigs are formed when short sequence reads from two different genomes are incorrectly assembled into one contig due to a short region of similar sequence.
 Also, polymorphism (i. e. little sequence variations) within divergent reads from the same genomic region might obscure your assembly. The same regions are then recognized as different loci.
 
-To recover coverage (proxy for relative abundance) and single nucleotide polymorphisms you can map your reads back to the assembly.
+To recover statistics of your assembly you can map your reads back to it. By this you will get information on how much of the assembly is covered by its reads in the sample.
 
 
 Source:NGS Tutorial MarMic
