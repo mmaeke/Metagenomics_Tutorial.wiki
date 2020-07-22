@@ -68,4 +68,4 @@ Also, polymorphism (i. e. little sequence variations) within divergent reads fro
 To recover statistics of your assembly you can map your reads back to it. By this you will get information on how much of the assembly is covered by its reads in the sample.
 
 
-Source:NGS Tutorial MarMic
+Reference: NGS Tutorial MarMic
