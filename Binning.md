@@ -14,3 +14,5 @@ After binning you will need to call some bin statistics, some you will already g
 
 For basic statistics you will be looking at are the completeness (presence or absence of single-copy genes) and contamination (number of copies of single-copy genes). Single-copy genes are 'essential' genes and account typically for less than 10% of all genes present in a single genome. Their function is related to central metabolsim processes or core genes. Further, different sets of proteins are used to assess completeness and contamination. Other statistics are Genome size, strain heterogeneity, the number of contigs or scaffolds and N50 values.
 
+The extracted bins of your target organisms will be used further for bin targeted reassemblies.
+
