@@ -6,7 +6,7 @@ One of the characteristics these binning programs use is **Coverage**. One thing
 
 Further you can distinguish bewtween different populations by their **GC** content. Different populations are likely to have a different GC content. 
 
-**Tetranucleotide frequencies**, **kmer frequencies**, **nucleotide composition** and other characteristics are further used to distinguish between different bins. 
+**Tetranucleotide frequencies**, **kmer frequencies**, **nucleotide composition**, **codon usage** and other characteristics are further used to distinguish between different bins. 
 
 This step will be done by your binning program. You will be using [Anvi'o](http://merenlab.org/software/anvio/) in the first place. Within this workflow [CONCOCT](https://github.com/BinPro/CONCOCT) is used for binning. To compare the binning you will also use [Metabat2](https://bitbucket.org/berkeleylab/metabat/src/master/).
 
