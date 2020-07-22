@@ -1,1 +1,5 @@
-Coming soon...
+Those programs, which are used to annotate genes, use algorithms to find coding open reading frames (ORFs). These ORFs are nucleotide sequences bounded by possible start (ATG, TTG, GTG) and stop codons (TAA, TAG, TGA). But these base triplets might also code for amino acids and therefore there is usually more than one possible start codon. The gene prediction program needs to identify the right one.
+
+When annotating our MAGs you might face some challenges. One challenge of course is your assembly quality. The better the quality, the better the results. Since you are dealing with metagenomic data you only have short reads. Even though you assemble your reads and try to lengthen sequences by performing bin targeted reassemblies, you might still have incomplete genes, some of the genes might even be missing. In the end you might be left with quite a high proportion of genes, which cannot be annotated.
+
+Here you will be working with [Prodigal](https://github.com/hyattpd/Prodigal). Prodigal is a Prokaryotic Dynamic Programming Gene-finding Algorithm. The program itself is an unsupervised machine learning algorithm and learns properties from the sequence itself, including genetic code, start codon usage and coding statistics.
