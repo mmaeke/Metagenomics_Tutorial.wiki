@@ -1,3 +1,3 @@
-If you want to have first insights into the abundance of microorganisms within your metagenome you can use your clean reads to do an abundance estimation. For this you can use the programs [Kraken2](https://ccb.jhu.edu/software/kraken2/) and [Bracken](https://ccb.jhu.edu/software/bracken/).
-Kraken2 does a classification of your reads using the database you are working with.
-Bracken uses the output of Kraken2 and does an abundance estimation.
+If you want to have first insights into the abundance of microorganisms within your metagenome you can use your clean reads to do an abundance estimation. For this you can use the programs [Kraken2](https://ccb.jhu.edu/software/kraken2/) and [Bracken](https://ccb.jhu.edu/software/bracken/) (Bayesian Reestimation of Abundance with KrakEN).
+Kraken2 does a classification of your reads using the database you are working with. Each k-mer within a query sequence is matched to the lowest common ancestor of all genomes, which contain this given k-mer.
+Bracken then uses the taxonomy labels and other information given by Kraken2 to compute the abundance of organisms at all taxonomic levels.
