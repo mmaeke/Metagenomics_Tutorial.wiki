@@ -32,7 +32,7 @@ The next step is to build De Bruijn graphs, starting at a linear sequence. Ident
 
 ![DeBruijn2](https://github.com/mmaeke/Metagenomics_Tutorial/blob/master/Images/DeBruijn2.png)
 
-![DeBruijn3](https://github.com/mmaeke/Metagenomics_Tutorial/blob/master/Images/DeBruijn3.png)
+![DeBruijngraph3](https://github.com/mmaeke/Metagenomics_Tutorial/blob/master/Images/DeBruijngraph3.png)
 
 ![DeBruijn4](https://github.com/mmaeke/Metagenomics_Tutorial/blob/master/Images/DeBruijn4.png)
 
