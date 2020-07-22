@@ -14,7 +14,7 @@ If you would like to dive deeper into the world of 'omics there are some good [S
 
 **Before now going deeper into the analysis we will first start with some basics:**
 
-In several steps of the tutorial you will read about "reads", "contigs", "scaffolds", etc., so here is a quick overview for you:
+In several steps of the tutorial you will read about "reads", "contigs", "scaffolds", etc., so here is a quick overview for you [1]:
 
 A **library** is a collection of similarly sized DNA fragments with known adapter sequences (20-40 bp) added to the 5' and 3' ends. The library contains your reads. 
 
@@ -28,3 +28,6 @@ A **scaffold** is further a part of a reconstructed sequence containing contigs 
   <img height="300" src="https://github.com/mmaeke/Metagenomics_Tutorial/blob/master/Images/Overview_MG.png" />
 </p>
 
+[1] http://www.metagenomics.wiki/pdf/definition
+
+Reference: http://www.metagenomics.wiki/pdf/definition
