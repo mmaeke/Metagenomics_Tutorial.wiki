@@ -4,7 +4,7 @@ This tutorial is meant to give you first insights into metagenomics and a possib
 All that is listed in this tutoral shall however help you to get a first idea of programs you can use (of course there are so many more possibilites out there). From here you can then also start exploring even more options. But let's stick to some basics and programs I found very easy to understand in the beginning, first.
 
 
-**Metagenomics** is the study of pooled DNA or RNA recovered from environmental sample containing organisms that have not been isolated and identified.
+**Metagenomics** is the study of pooled DNA  recovered from environmental sample containing a mixture of organisms that most times do not have a cultured representative.
 
 A **metagenome** is a collection of genomes from all the cells present in a particular environment.
 *(Brock, 15th edition)*
@@ -18,11 +18,11 @@ In several steps of the tutorial you will read about "reads", "contigs", "scaffo
 
 A **library** is a collection of similarly sized DNA fragments with known adapter sequences (20-40 bp) added to the 5' and 3' ends. The library contains your reads. 
 
-The expression **reads** is used for single DNA or protein fragments.
+The expression **reads** is used for single DNA fragments.
 
-**Contigs** are then contiguous reads, which belong to the same genetic source and consist of two or more reads.
+**Contigs** are then contiguous reads, which allow the reconstruction of a genome sequence.
 
-A **scaffold** is further a part of a reconstructed sequence containing contigs and gaps.
+**Scaffolds** consist of more than one contig, of which we know that they are contiguous. In scaffolds however there is a missing gap between them.
 
 <p align="center">
 <img src="https://github.com/mmaeke/Metagenomics_Tutorial/blob/master/Images/Overview_MGs.png" />
