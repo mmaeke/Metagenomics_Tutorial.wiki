@@ -1,6 +1,6 @@
 When doing your de novo assembly you used general parameters. This however might mean, these parameteres weren't optimized for your particular genome. Doing reassemblies might thereofore help to improve the quality of your assembly and therefore also your genome bins.
 
-In the previous step you extracted bins. By now remapping your bin to your metagenomic reads you can improve your further assembly. This might help to reduce for example the number of contigs, scaffolds, or improve N50 values. We will be using [Bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) for this step.
+In the previous step you extracted bins. By now remapping your your metagenomic reads to your bin you can improve your further assembly. This might help to reduce for example the number of contigs or scaffolds, or improve N50 values by getting longer contigs/scaffolds. We will be using [Bowtie2](http://bowtie-bio.sourceforge.net/bowtie2/index.shtml) for this step.
 
 What happens during bin targeted reassemblies is that you take your paired-end reads and map these back to the bin you retrieved. All reads, which are associated with those scaffolds in the bin will then be extracted. By this you only end up with those reads, which are of interest for you at that point. You will then not deal with such a big dataset anymore. With your new mapped reads you will make a new assembly. You again perform the binning step, extract your bins and do the next reassembly. This step has to be repeated until you cannot see an improvement of your bin anymore.
 
