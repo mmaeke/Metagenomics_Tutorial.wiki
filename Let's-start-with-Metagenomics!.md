@@ -15,7 +15,7 @@ A metagenomic analysis consists of various steps. Below you can find a general w
    - Binning
    - Annotation
 
-    Basically, you have many puzzles mixed together and now your goal is to tell those puzzles apart by finding those pieces belonging together. Then, further characteristics will help you to sort the different puzzles and make more sense out of every one of them.
+    Basically, you have many puzzles mixed together and now your goal is to tell those puzzles apart by finding those pieces belonging together. Then, further characteristics will help you to sort the different puzzles and make more sense out of every one of them. This clustering is then called binning.
 
     To further improve the quality and completeness of your metagenomic reads you can perform bin targeted reassemblies. This means you use your retrieved bins and map these back to the assembly. This might fill gaps and lengthen sequences. 
 
