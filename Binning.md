@@ -1,4 +1,4 @@
-Binning means to tell your sequences apart. You are now looking at different characteristics of the contigs/scaffolds and this will help to figure out which of the contigs/scaffolds are belonging to the same population. 
+Binning is the process of grouping scaffolds and contigs in "bins", that ideally represent single genomes/organisms. You are now looking at different characteristics of the contigs/scaffolds and this will help to figure out which of the contigs/scaffolds are belonging to the same population. 
 
 There are many different binning algorithms. What all of them do is cluster contigs into bins.
 
