@@ -14,7 +14,7 @@ is one of the programs you can use for the Quality Check. After running this pro
 9. Sequence Duplication Levels
 10. Overrepresented Sequences
 
-You will directly receive information about your different modules. The tick shows you that everything is okay, the exclamation mark tells you something is unusual and you should have a look at it, the X tells you something is really unusual and may be wrong.
+You will directly receive information about your different modules. The tick shows you that everything is okay, the exclamation mark tells you something is unusual and you should have a look at it, the X tells you something is really unusual and may be wrong. But since FastQC was developed for human analysis in the first place, an X might also be given, even though your samples are fine.
 
 A good introduction to the program [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/) is given in this [Video](https://www.youtube.com/watch?v=bz93ReOv87Y)
 
