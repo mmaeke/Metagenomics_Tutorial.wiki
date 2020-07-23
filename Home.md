@@ -24,8 +24,7 @@ The expression **reads** is used for single DNA or protein fragments.
 
 A **scaffold** is further a part of a reconstructed sequence containing contigs and gaps.
 
-<p align="center">
-  <img height="300" src="https://github.com/mmaeke/Metagenomics_Tutorial/blob/master/Images/Overview_MG.png" />
+<p align="center">https://github.com/mmaeke/Metagenomics_Tutorial/blob/master/Images/Overview_MGs.png" />
 </p>
 
 References:
