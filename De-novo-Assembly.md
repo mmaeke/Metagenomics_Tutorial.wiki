@@ -1,4 +1,4 @@
-Most sequencing methods rely on sequencing a library of genome fragments. While sequencing one does not sequence a whole chromosome but many small reads, which contain parts of a DNA sequence. Coming back to the puzzle analogy this means you are now at the step that you have this big pile (metagenome) of puzzles (single genomes within your metagneome) in front of you. Now you try to collect the pieces (reads) belonging to the same puzzle (genomes), to complete the single puzzles. And this is what you will try to do with your assembly. The assembly will provide you with longer genetic information by making contigs from reads and scaffolds from contigs.
+Most sequencing methods rely on sequencing a library of genome fragments. While sequencing one does not sequence a whole chromosome but many small reads, which contain parts of a DNA sequence. Coming back to the puzzle analogy this means you are now at the step that you have this big pile (metagenome) of puzzles (single genomes within your metagenome) in front of you. Now you try to collect the pieces (reads) belonging to the same puzzle (genomes), to complete the single puzzles. And this is what you will try to do with your assembly. The assembly will provide you with longer genetic information by making contigs from reads and scaffolds from contigs.
 
 However, you now have to find the pieces, which fit together. The pieces are called kmers. A kmer is a subsequence of the length *k*, so let's say k=3, in this case a kmer could look like this: ATG. Another possibility: k=6, this could then look like this: TAAATG. 
 
@@ -12,7 +12,7 @@ This could be a possible path, but you might have already seen:
 
 there are also other possibilities. So, at most of the vertexes, there are also other options to continue to the next and this makes computation kind of impossible. 
 
-A new idea was coming from Nicolaas Govert de Bruijn, a durch Mathematician. He proposed to construct a graph where every k-mer corresponds to an edge rather than a vertex, and where each k-universal srtring corresponds to an Eulerian path. (So, a path where the edges and not the vertexes are visited only once) Sounds complicated, but let's just have a quick look at it.
+A new idea was coming from Nicolaas Govert de Bruijn, a dutch Mathematician. He proposed to construct a graph where every k-mer corresponds to an edge rather than a vertex, and where each k-universal srtring corresponds to an Eulerian path. (So, a path where the edges and not the vertexes are visited only once) Sounds complicated, but let's just have a quick look at it.
 
 You now use kmers not as vertexes but as edges.
 
