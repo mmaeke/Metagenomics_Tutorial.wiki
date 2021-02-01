@@ -8,9 +8,9 @@ Further you can distinguish bewtween different populations by their **GC** conte
 
 **Tetranucleotide frequencies**, **kmer frequencies**, **nucleotide composition**, **codon usage** and other characteristics are further used to distinguish between different bins. 
 
-This step will be done by your binning program. You will be using [Anvi'o](http://merenlab.org/software/anvio/) in the first place. Within this workflow [CONCOCT](https://github.com/BinPro/CONCOCT) is used for binning. To compare the binning you will also use [Metabat2](https://bitbucket.org/berkeleylab/metabat/src/master/).
+This step will be done by your binning program. You will be using [CONCOCT](https://github.com/BinPro/CONCOCT) for the binning. To compare the binning you will also use [Metabat2](https://bitbucket.org/berkeleylab/metabat/src/master/).
 
-After binning you will need to call some bin statistics, some you will already get from Anvi'o but there are also other programs like [CheckM](https://ecogenomics.github.io/CheckM/).
+After binning you will need to call some bin statistics using [CheckM](https://ecogenomics.github.io/CheckM/).
 
 For basic statistics you will be looking at are the completeness (presence or absence of single-copy genes) and contamination (number of copies of single-copy genes). Single-copy genes are 'essential' genes and account typically for less than 10% of all genes present in a single genome. Their function is related to central metabolsim processes or core genes. Further, different sets of proteins are used to assess completeness and contamination. Other statistics are Genome size, strain heterogeneity, the number of contigs or scaffolds and N50 values.
 
