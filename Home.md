@@ -25,7 +25,7 @@ The expression **reads** is used for single DNA fragments.
 **Scaffolds** consist of more than one contig, of which we know that they are contiguous. In scaffolds however there is a missing gap between them.
 
 <p align="center">
-<img src="https://github.com/mmaeke/Metagenomics_Tutorial/blob/master/Images/Overview_MGs.png" />
+<img src="https://github.com/Microbial-Ecophysiology/Metagenomics_Tutorial/blob/master/Images/Overview_MGs.png" />
 </p>
 
 References:
